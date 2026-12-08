@@ -1,8 +1,4 @@
-<p align="left">
-  <img src="./fastrdf-logo.svg" alt="fastrdf logo" height="56">
-</p>
-
-# Data Treehouse
+# <img src="./fastrdf-logo.svg" alt="fastrdf logo" height="36" align="top"> Data Treehouse
 
 **Your data platform knows where the data is. We add what it means.**
 
